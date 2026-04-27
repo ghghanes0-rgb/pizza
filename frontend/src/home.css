@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+}
+
+.home {
+    text-align: center;
+    padding: 20px;
+}
+
+.home h1 {
+    color: #d35400;
+    margin-bottom: 30px;
+}
+
+.pizza-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.pizza-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.pizza-card:hover {
+    transform: translateY(-5px);
+}
+
+.pizza-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.pizza-card h3 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+.pizza-card p {
+    color: #777;
+    min-height: 40px;
+}
+
+.pizza-card h4 {
+    color: #e67e22;
+    margin: 10px 0;
+}
+
+.pizza-card button {
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.pizza-card button:hover {
+    background: #d35400;
+}
